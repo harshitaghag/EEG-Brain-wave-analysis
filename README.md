@@ -27,10 +27,9 @@ Tools & Libraries Used
 
 How to Run
 
-1. Install the required libraries:bash
+1. Install the required libraries:
 pip install pandas numpy matplotlib scikit-learn
-Use code with caution.
 2. Place sstudent_engagement_dataset.csv in the same folder as the Python script.
-3. Run the script to launch the interactive explorer:bash
+3. Run the script to launch the interactive explorer
 python your_script_name.py
-Use code with caution.
+
