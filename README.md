@@ -31,5 +31,6 @@ How to Run
 pip install pandas numpy matplotlib scikit-learn
 2. Place sstudent_engagement_dataset.csv in the same folder as the Python script.
 3. Run the script to launch the interactive explorer
-python your_script_name.py
+python explore_data.py
+python generate_report.py
 
