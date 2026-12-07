@@ -29,7 +29,7 @@ How to Run
 
 1. Install the required libraries:
 pip install pandas numpy matplotlib scikit-learn
-2. Place student_engagement_dataset.csv in the same folder as the Python script.
+2. Place sstudent_engagement_dataset.csv in the same folder as the Python script.
 3. Run the script to launch the interactive explorer
 python your_script_name.py
 
